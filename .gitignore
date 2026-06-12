@@ -1,0 +1,8 @@
+build/
+*.apk
+com
+table.apk.idsig
+compile_commands.json
+include/**/*.o
+include/libraylib.a
+*.keystore
